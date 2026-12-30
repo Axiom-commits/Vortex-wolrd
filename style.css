@@ -1,0 +1,28 @@
+:root { color-scheme: dark; --cyan:#42e8ff; --violet:#9b65ff; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#050814; font-family:Arial,Helvetica,sans-serif; touch-action:none; }
+    canvas { display:block; width:100%; height:100%; }
+    #loading { position:fixed; inset:0; z-index:20; display:grid; place-content:center; text-align:center; gap:14px; background:radial-gradient(circle at 50% 42%,#182b55,#070b18 62%,#03050b); transition:opacity .7s; }
+    #loading h1 { margin:0; letter-spacing:.22em; font-size:clamp(30px,8vw,62px); text-shadow:0 0 25px #42e8ff; }
+    #loading p { margin:0; color:#b8c9e8; letter-spacing:.16em; font-size:12px; }
+    .loadbar { width:min(250px,70vw); height:4px; margin:8px auto 0; background:#23304d; overflow:hidden; border-radius:8px; }
+    .loadbar span { display:block; width:100%; height:100%; background:linear-gradient(90deg,var(--cyan),var(--violet)); animation:load 1.4s ease-in-out infinite; transform-origin:left; }
+    @keyframes load { 0%{transform:scaleX(.08)} 60%{transform:scaleX(.85)} 100%{transform:scaleX(1)} }
+    #hud { position:fixed; inset:0; pointer-events:none; z-index:5; color:white; }
+    .topline { position:absolute; top:14px; left:14px; right:14px; display:flex; justify-content:space-between; align-items:flex-start; gap:8px; }
+    .brand { font-weight:800; letter-spacing:.15em; font-size:13px; text-shadow:0 0 12px #42e8ff; }
+    .sub { color:#a9bddb; font-size:10px; letter-spacing:.13em; margin-top:4px; }
+    .status { background:#081329bb; border:1px solid #4adfff66; border-radius:10px; padding:8px 10px; font-size:11px; color:#bdefff; }
+    #hint { position:absolute; top:75px; left:50%; transform:translateX(-50%); background:#071225b8; border:1px solid #56dfff55; border-radius:20px; padding:7px 12px; color:#d7f7ff; font-size:11px; white-space:nowrap; }
+    #controls { position:fixed; inset:0; z-index:10; pointer-events:none; }
+    #stickBase { position:absolute; left:22px; bottom:25px; width:116px; height:116px; border-radius:50%; background:#0b183b88; border:2px solid #8adfff77; box-shadow:0 0 22px #2acfff33; pointer-events:auto; touch-action:none; }
+    #stick { position:absolute; width:48px; height:48px; border-radius:50%; left:32px; top:32px; background:linear-gradient(145deg,#65f1ff,#6767ff); box-shadow:0 0 18px #42e8ff99; }
+    .buttons { position:absolute; right:15px; bottom:22px; display:grid; grid-template-columns:repeat(2,66px); gap:9px; pointer-events:auto; }
+    button { color:#eafaff; background:linear-gradient(145deg,#12254aee,#11152eee); border:1px solid #53dfff88; border-radius:14px; min-height:54px; padding:8px 5px; font-size:10px; font-weight:700; letter-spacing:.04em; box-shadow:0 0 15px #2acfff22; touch-action:manipulation; }
+    button:active { transform:scale(.96); background:#254a75; }
+    #cameraBtn { grid-column:span 2; min-height:42px; }
+    #pauseOverlay { display:none; position:fixed; inset:0; z-index:15; background:#030713cc; place-content:center; text-align:center; color:white; }
+    #pauseOverlay.show { display:grid; }
+    #pauseOverlay h2 { letter-spacing:.2em; }
+    #pauseOverlay button { min-width:150px; }
+    @media (min-width:800px) { #stickBase{width:130px;height:130px} #stick{left:39px;top:39px} .buttons{right:28px;bottom:28px} }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#070b18" />
+  <title>VORTEX — WRONG DIMENSION</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="loading">
+    <h1>VORTEX</h1>
+    <p>WRONG DIMENSION</p>
+    <div class="loadbar"><span></span></div>
+    <p>INITIALIZING WORLD...</p>
+  </div>
+
+  <div id="hud">
+    <div class="topline">
+      <div><div class="brand">VORTEX</div><div class="sub">WRONG DIMENSION · BUILD 0.1</div></div>
+      <div class="status" id="modeLabel">CAMERA: THIRD-PERSON</div>
+    </div>
+    <div id="hint">Explore the city · Find the dimensional portal</div>
+  </div>
+
+  <div id="controls">
+    <div id="stickBase"><div id="stick"></div></div>
+    <div class="buttons">
+      <button id="cameraBtn">CAMERA: THIRD-PERSON</button>
+      <button id="jumpBtn">JUMP</button>
+      <button id="interactBtn">INTERACT</button>
+      <button id="droneUpBtn">DRONE +</button>
+      <button id="droneDownBtn">DRONE −</button>
+      <button id="pauseBtn" style="grid-column:span 2">PAUSE</button>
+    </div>
+  </div>
+
+  <div id="pauseOverlay">
+    <h2>VORTEX PAUSED</h2>
+    <p>Build 0.1 · World prototype</p>
+    <button id="resumeBtn">RESUME GAME</button>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
